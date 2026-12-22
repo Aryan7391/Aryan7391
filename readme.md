@@ -198,8 +198,7 @@ Google AI Professional Certificate (Coursera)
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Aryan7391&layout=compact&theme=tokyonight&hide_border=true&background=0D1117" width="48%"/>
-<img src="https://github-profile-trophy.vercel.app/?username=Aryan7391&theme=tokyonight&no-frame=true&column=4&margin-w=8" width="48%"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Aryan7391&layout=compact&hide=html,jupyter%20notebook&theme=tokyonight&hide_border=true&background=0D1117" width="48%"/>
 
 </div>
 
